@@ -10,12 +10,16 @@ Items in bold have **not** been implemented.
 
 ## Wands
 * Wand of Swapping
+* Wand of Displacement
 * **Wand of Earth Moving**
 
 ## Equipment
 * Ring of Protection
 * Shortsword
 * Cloak of Invisibility
+
+## Projectiles
+* **Bomb**
 
 ## Special
 * Level-up Item

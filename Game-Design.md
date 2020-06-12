@@ -20,8 +20,9 @@ On every main floor there will be an item used to level up. Upon levelling you w
 Names are WIP.
 
 ### Fighter: Melee traditionalist
-Skills:
-1. ?
+Skill Ideas:
+* Dual wielding
+* Extra STR based on how many enemies surrounding.
 
 ### Acrobat: Movement master
 Skills:

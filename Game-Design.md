@@ -30,7 +30,7 @@ Skills:
 
 ### Scholar: Wand specialist
 Skills:
-1. Gain wand charges.
+1. Gain wand charges on going down a floor.
 
 ### Artificer: Equipment specialist
 Skills:

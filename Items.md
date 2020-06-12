@@ -13,6 +13,8 @@ Items in bold have **not** been implemented.
 
 ## Equipment
 * Ring of Protection
+* Shortsword
+* Cloak of Invisibility
 
 ## Special
 * Level-up Item

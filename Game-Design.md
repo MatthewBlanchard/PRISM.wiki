@@ -27,7 +27,7 @@ Skills:
 Skills:
 1. Gain random extra movement.
 
-### Wizard: Wand specialist
+### Scholar: Wand specialist
 Skills:
 1. Gain wand charges.
 

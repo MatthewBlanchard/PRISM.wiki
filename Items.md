@@ -10,6 +10,7 @@ Items in bold have **not** been implemented.
 
 ## Wands
 * Wand of Swapping
+* Wand of Earth Moving
 
 ## Equipment
 * Ring of Protection

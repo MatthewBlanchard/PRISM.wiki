@@ -25,4 +25,4 @@ Items in bold have **not** been implemented.
 * **Bomb**
 
 ## Special
-* Level-up Item
+* **Level-up Item**

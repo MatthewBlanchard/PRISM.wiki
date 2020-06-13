@@ -11,12 +11,15 @@ Items in bold have **not** been implemented.
 ## Wands
 * Wand of Swapping
 * Wand of Displacement
+* Wand of Lethargy (infinite)
 * **Wand of Earth Moving**
+* **Wand of Banishment**
 
 ## Equipment
 * Ring of Protection
 * Shortsword
 * Cloak of Invisibility
+* Slippers of Swiftness
 
 ## Projectiles
 * **Bomb**

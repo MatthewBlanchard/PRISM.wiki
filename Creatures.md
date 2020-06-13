@@ -1,4 +1,4 @@
-Monsters in bold have **not** been implemented.
+Creatures in bold have **not** been implemented.
 
 * **Rat** (or other small creature)
   * Spawns in groups

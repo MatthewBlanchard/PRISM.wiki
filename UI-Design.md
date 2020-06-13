@@ -15,4 +15,7 @@
 * Layout
   * Panel on right side
 
+* Inventory
+  * Have a `use` key, which shows the highest priority action for that item. (zap for wands, eat for food, etc)
+
 * Screenshots in here eventually...

@@ -18,7 +18,7 @@ Items in bold have **not** been implemented.
 ## Equipment
 * Ring of Protection
 * Shortsword
-* Cloak of Invisibility
+* Cloak of Invisibility (need to make an ability)
 * Slippers of Swiftness
 
 ## Projectiles

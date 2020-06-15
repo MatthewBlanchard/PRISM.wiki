@@ -23,7 +23,7 @@ Skills:
 
 ### Artificer: Equipment specialist
 Skills:
-1. ?
+1. +X on all equipment stats.
 
 ### Alchemist: Potion user
 Skill Ideas:

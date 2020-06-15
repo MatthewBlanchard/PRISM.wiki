@@ -29,5 +29,5 @@ Skills:
 Skill Ideas:
 * Combine potions
 * Dip weapons in potion (giving them an effect for X strikes)
-* Increased potion effects
+* Increased potion effects (AoE, range, duration, power...)
 * Potion arrows / bombs

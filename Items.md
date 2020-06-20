@@ -1,6 +1,8 @@
 Items in bold have **not** been implemented.
 ## Potions
 * Potion of Healing 
+* Potion of Density
+* **Potion of Profundity**
 * **Potion of Rage**: Gain STR for every kill.
 
 ## Foods
@@ -11,13 +13,15 @@ Items in bold have **not** been implemented.
 ## Wands
 * Wand of Swapping
 * Wand of Displacement
-* Wand of Lethargy (infinite)
+* Wand of Lethargy
 * **Wand of Earth Moving**
 * **Wand of Banishment**
 
 ## Equipment
 * Ring of Protection
+* Ring of Regneration (improves healing)
 * Shortsword
+* Dagger of Venom
 * Cloak of Invisibility (need to make an ability)
 * Slippers of Swiftness
 
@@ -25,4 +29,5 @@ Items in bold have **not** been implemented.
 * **Bomb**
 
 ## Special
-* **Level-up Item**
+* Key
+* Prism of Enlightenmen

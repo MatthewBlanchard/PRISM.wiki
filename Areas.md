@@ -2,6 +2,7 @@
 Clusters of rooms and caves. 
 
 ### Special Rooms
+* Spider nests
 
 ### Inhabitants 
 See "Creatures" for more info.

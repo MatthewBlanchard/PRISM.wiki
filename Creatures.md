@@ -23,6 +23,9 @@ Creatures in bold have **not** been implemented.
   * Spider
   * Tries to web you and drag you to its nest
 
-* **Shardlings**
+* **Shardling**
   * Animated shards that serve as guardians of the megashard
   * Will be many varieties
+
+* **Shardhusk**
+  * Zombie-like creature controlled/infected by shards?

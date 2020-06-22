@@ -1,10 +1,5 @@
 Creatures in bold have **not** been implemented.
 
-* **Rat** (or other small creature)
-  * Spawns in groups
-  * Can only damage another actor if other (1+) rats surround the target
-  * Fast but low damage
-
 * **Sqeeter**
   * Mosquito-like creature
   * Follows light
@@ -12,12 +7,22 @@ Creatures in bold have **not** been implemented.
 
 * **Shroomfolk**
   * Mushroom people
+  * Will probably be more varieties
 
 * **Gobbos**
   * Friendly goblin-like creatures
 
-* **Elves**
+* **Sprigs**
   * Small elf-like creatures
   * Steals items that are not equipped
 
+* **Fink**
+  * Rat-like rodent
 
+* **Webweaver**
+  * Spider
+  * Tries to web you and drag you to its nest
+
+* **Shardlings**
+  * Animated shards that serve as guardians of the megashard
+  * Will be many varieties

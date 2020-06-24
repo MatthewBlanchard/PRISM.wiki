@@ -29,3 +29,6 @@ Creatures in bold have **not** been implemented.
 
 * **Shardhusk**
   * Zombie-like creature controlled/infected by shards?
+
+* **Shard Golem**
+  * Rock creature infused by shards

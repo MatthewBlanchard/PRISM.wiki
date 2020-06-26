@@ -1,33 +1,36 @@
 # Overview
-On every floor there will be a `Prism of Enlightenment`, which the player can use to level up. Upon levelling up, they can pick **one** stat to level up, and every X level ups, a skill from one of five archetypes. 
+On every floor there will be a `Prism of Enlightenment`, which the player can use to level up. Upon levelling up, they can pick **one** stat to level up, and every second level, an additional **feat** themed around the stat.
 
 ## Stats
-* Strength
-* Dexterity
-* Constitution
-* Intelligence
 
-## Archetypes
-### Fighter: Melee traditionalist
-Skill Ideas:
-* Dual wielding
-* Extra STR based on how many enemies surrounding.
+### Strength
+|Level|Feat #1|Feat #2|
+|-----|-------|-------|
+|1|||
+|2|||
+|3|||
+### Dexterity
+|Level|Feat #1|Feat #2|
+|-----|-------|-------|
+|1|||
+|2|||
+|3|||
+### Constitution
+|Level|Feat #1|Feat #2|
+|-----|-------|-------|
+|1|||
+|2|||
+|3|||
+### Intelligence
+|Level|Feat #1|Feat #2|
+|-----|-------|-------|
+|1|||
+|2|||
+|3|||
+### Wisdom
+|Level|Feat #1|Feat #2|
+|-----|-------|-------|
+|1|||
+|2|||
+|3|||
 
-### Acrobat: Movement master
-Skills:
-1. Gain random extra movement.
-
-### Scholar: Wand specialist
-Skills:
-1. Gain wand charges on going down a floor.
-
-### Artificer: Equipment specialist
-Skills:
-1. +X on all equipment stats.
-
-### Alchemist: Potion user
-Skill Ideas:
-* Combine potions
-* Dip weapons in potion (giving them an effect for X strikes)
-* Increased potion effects (AoE, range, duration, power...)
-* Potion arrows / bombs

@@ -24,7 +24,7 @@ On every floor there will be a `Prism of Enlightenment`, which the player can us
 ### Intelligence
 |Level|Feat #1|Feat #2|
 |-----|-------|-------|
-|1||X|
+|1|25% faster wand zapping|X|
 |3|Gain wand charges on floor down||
 |5||X|
 ### Wisdom

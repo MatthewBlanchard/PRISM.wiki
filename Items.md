@@ -2,8 +2,8 @@ Items in bold have **not** been implemented.
 ## Potions
 * Potion of Healing 
 * Potion of Density
+* Potion of Anger: Gain STR for every kill.
 * **Potion of Profundity**
-* **Potion of Rage**: Gain STR for every kill.
 
 ## Foods
 * Parsnip

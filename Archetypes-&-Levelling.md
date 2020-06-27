@@ -6,26 +6,26 @@ On every floor there will be a `Prism of Enlightenment`, which the player can us
 ### Strength
 |Level|Feat #1|Feat #2|
 |-----|-------|-------|
-|1|Gain STR when surrounded by 3+ enemies|X|
-|3|||
+|1||X|
+|3|Gain STR when surrounded by 3+ enemies||
 |5||X|
 ### Dexterity
 |Level|Feat #1|Feat #2|
 |-----|-------|-------|
 |1||X|
-|3|||
+|3|Your next hit after killing an enemy is a crit||
 |5||X|
 ### Constitution
 |Level|Feat #1|Feat #2|
 |-----|-------|-------|
-|1|Gain small amount of HP on floor down|X|
-|3|||
+|1||X|
+|3|Gain HP on floor down|Crits against you fail|
 |5||X|
 ### Intelligence
 |Level|Feat #1|Feat #2|
 |-----|-------|-------|
-|1|Gain wand charges on floor down|X|
-|3|||
+|1||X|
+|3|Gain wand charges on floor down||
 |5||X|
 ### Wisdom
 |Level|Feat #1|Feat #2|

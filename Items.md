@@ -14,6 +14,7 @@ Items in bold have **not** been implemented.
 * Wand of Swapping
 * Wand of Displacement
 * Wand of Lethargy
+* Wand of Fireball
 * **Wand of Earth Moving**
 * **Wand of Banishment**
 

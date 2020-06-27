@@ -31,6 +31,6 @@ On every floor there will be a `Prism of Enlightenment`, which the player can us
 |Level|Feat #1|Feat #2|
 |-----|-------|-------|
 |1||X|
-|3|||
+|3|Dipping weapons in potions|Potion bombs|
 |5||X|
 

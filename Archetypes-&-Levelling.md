@@ -12,7 +12,7 @@ On every floor there will be a `Prism of Enlightenment`, which the player can us
 ### Dexterity
 |Level|Feat #1|Feat #2|
 |-----|-------|-------|
-|1||X|
+|1|25% faster throwing|X|
 |3|Your next hit after killing an enemy is a crit||
 |5||X|
 ### Constitution

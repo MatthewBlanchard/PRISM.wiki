@@ -50,6 +50,10 @@ Character progression will be through items the player finds, and **feats**, whi
 * When you scry on a creature or item all creatures or items of that type are scry'd.
 * You know the location of all food and potions on each floor.
 
+### Potions
+* Your potion effects last 25/50/100% longer.
+* Your potion effects are 25/50/100% more powerful.
+
 ### Moving
 * You move 5/10/15% faster. You have a 25/50/100% chance to not trigger traps.
  

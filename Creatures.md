@@ -1,13 +1,18 @@
 Creatures in bold have **not** been implemented.
 
-* **Sqeeter**
+* Sqeeter
   * Mosquito-like creature
   * Follows light
   * Fast but very low damage and health
 
+* **Queen Sqeeter**
+  * Leader of a pack of sqeeters
+  * Shoots light on targets to make sqeeters attack them
+  * A little tankier than her sqeeters
+
 * **Shroomfolk**
   * Mushroom people
-  * Will probably be more varieties
+  * Will probably be several varieties
 
 * **Gobbos**
   * Friendly goblin-like creatures

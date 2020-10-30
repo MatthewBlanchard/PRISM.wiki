@@ -27,6 +27,7 @@ Items in bold have **not** been implemented.
 * Dagger of Venom
 * Cloak of Invisibility (need to make an ability)
 * Slippers of Swiftness
+* Sword of Dashing
 
 ## Projectiles
 * **Bomb**

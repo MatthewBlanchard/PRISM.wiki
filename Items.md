@@ -9,7 +9,8 @@ Items in bold have **not** been implemented.
 * Parsnip
 
 ## Scrolls
-* **Scroll of Enlightenment**: Reveals the prism
+* Scroll of Enlightenment: Reveals the prism
+* Scroll of Mapping: Reveals the layout of the map
 
 ## Wands
 * Wand of Swapping
@@ -30,7 +31,7 @@ Items in bold have **not** been implemented.
 * Sword of Dashing
 
 ## Projectiles
-* **Bomb**
+* Bomb
 
 ## Special
 * Key

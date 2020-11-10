@@ -17,6 +17,8 @@ Items in bold have **not** been implemented.
 * Wand of Displacement
 * Wand of Lethargy
 * Wand of Fireball
+* **Wand of Unstable Shard**
+* **Wand of Magic Missile**
 * **Wand of Light**
 * **Wand of Earth Moving**
 * **Wand of Banishment**

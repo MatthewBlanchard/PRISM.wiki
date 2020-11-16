@@ -3,7 +3,6 @@ Items in bold have **not** been implemented.
 * Potion of Healing 
 * Potion of Density
 * Potion of Anger: Gain STR for every kill.
-* **Potion of Profundity**
 
 ## Foods
 * Parsnip
@@ -18,19 +17,26 @@ Items in bold have **not** been implemented.
 * Wand of Lethargy
 * Wand of Fireball
 * **Wand of Unstable Shard**
-* **Wand of Magic Missile**
-* **Wand of Light**
+* Wand of Blastin'
+* Wand of Light
 * **Wand of Earth Moving**
 * **Wand of Banishment**
+
+## Weapons
+* Shortsword
+* Dagger of Venom
+* Sword of Dashing
+* Cleaver of Meats
+
+## Armor
+* Cloak of Invisibility (need to make an ability)
+* Robe of Wonders
 
 ## Equipment
 * Ring of Protection
 * Ring of Regneration (improves healing)
-* Shortsword
-* Dagger of Venom
-* Cloak of Invisibility (need to make an ability)
 * Slippers of Swiftness
-* Sword of Dashing
+
 
 ## Projectiles
 * Bomb

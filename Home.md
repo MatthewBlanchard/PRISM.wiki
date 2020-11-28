@@ -7,3 +7,6 @@ Whimsical fantasy inspired by the likes of Adventure Time, with themes from the 
 
 ## Length
 ~15 floors with optional side floors. 1-2 hours to win, with an average run being 10-30 minutes long.
+
+## Guiding Philosophy
+A roguelike with roguelite sensibilities. Runs should be relatively short, and there should be a focus on cool combos with items and feats.

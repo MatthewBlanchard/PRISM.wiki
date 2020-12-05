@@ -1,3 +1,10 @@
+### Ideas
+* Retrieve projectiles after death
+* Gain ATK when surrounded by enemies
+* Gain HP / wand charges when going down a floor
+* Critical hits against you fail
+
+### Implemented
 * Baffled Brute: +2 ATK -2 MGK
 
 * Chemical Curiosity: Gain wand charges on potion use

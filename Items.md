@@ -3,6 +3,8 @@ Items in bold have **not** been implemented.
 * Potion of Healing 
 * Potion of Density
 * Potion of Anger: Gain STR for every kill.
+* Potion of Focus: +CRIT, -AC
+* Potion of Recall: Teleport back to where you drank it after X turns.
 
 ## Foods
 * Parsnip

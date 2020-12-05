@@ -26,6 +26,7 @@ Items in bold have **not** been implemented.
 
 ## Weapons
 * Shortsword
+* Axe
 * Dagger of Venom
 * Sword of Dashing
 * Cleaver of Meats

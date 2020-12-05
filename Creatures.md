@@ -1,5 +1,17 @@
 Creatures in bold have **not** been implemented.
 
+* Gloop
+  * Harmless globs that wander around
+  * Can be picked up, and explode when thrown
+
+* Snips
+  * Living parsnips, can be picked up and eaten
+  * Tasty
+
+* **Gazer**
+  * An eyeball
+  * Distorts reality and slows the player
+
 * Sqeeter
   * Mosquito-like creature
   * Follows light
